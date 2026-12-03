@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Firstlight Radar — pre-token launch radar</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <div class="mark" aria-hidden="true"></div>
+    <div>
+      <h1>Firstlight Radar</h1>
+      <p class="sub">Pre-token protocols ranked by expected launch value — conditional value × peer-record odds</p>
+    </div>
+  </div>
+  <div class="asof" id="asof"></div>
+</header>
+
+<section class="strip" id="integrity" aria-label="Integrity"></section>
+<section class="method" id="method" aria-label="Model tests"></section>
+
+<section class="controls" aria-label="Filters">
+  <label>Search <input id="q" type="search" placeholder="name or slug"></label>
+  <label>Category <select id="cat"><option value="">All categories</option></select></label>
+  <label>Farm verdict
+    <select id="verdict">
+      <option value="">All verdicts</option><option>FARM</option><option>THIN</option><option>SKIP</option>
+    </select>
+  </label>
+  <label class="check"><input id="watch" type="checkbox"> Watchlist only (40)</label>
+  <label>Sort
+    <select id="sort">
+      <option value="rank">Expected value</option>
+      <option value="cond">Conditional value</option>
+      <option value="odds">Odds</option>
+      <option value="tvl">TVL</option>
+      <option value="net">Net $/hour</option>
+    </select>
+  </label>
+  <div class="count" id="count"></div>
+</section>
+
+<main class="layout">
+  <section class="board" aria-label="Board">
+    <table>
+      <thead><tr>
+        <th class="r">#</th><th>Protocol</th><th class="r">TVL</th><th class="r">7d</th>
+        <th class="r">Conditional</th><th class="r">Odds</th><th class="r">Expected</th>
+        <th class="r">Net $/h</th><th>Verdict</th>
+      </tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </section>
+  <aside class="detail" id="detail" aria-label="Protocol detail"></aside>
+</main>
+
+<footer class="foot" id="foot"></footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
